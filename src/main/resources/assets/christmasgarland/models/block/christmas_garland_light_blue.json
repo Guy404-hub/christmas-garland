@@ -1,0 +1,10 @@
+{
+  "parent": "christmasgarland:block/garland_base",
+  "textures": {
+    "berry": "christmasgarland:block/berry_light_blue",
+    "ribbon": "christmasgarland:block/ribbon_light_blue",
+    "gold": "christmasgarland:block/gold",
+    "string": "christmasgarland:block/string",
+    "bell": "christmasgarland:block/bell"
+  }
+}

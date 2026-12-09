@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "christmasgarland:block/christmas_garland_purple"
+    },
+    "facing=east": {
+      "model": "christmasgarland:block/christmas_garland_purple",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "christmasgarland:block/christmas_garland_purple",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "christmasgarland:block/christmas_garland_purple",
+      "y": 270
+    }
+  }
+}

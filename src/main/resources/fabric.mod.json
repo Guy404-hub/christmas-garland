@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "id": "christmaslights",
+  "id": "christmasgarland",
   "version": "${version}",
-  "name": "Christmas Lights",
-  "description": "Wall-mounted, blinking christmas light strings in 5 colours. Neighbouring pieces connect seamlessly.",
+  "name": "Christmas Garland",
+  "description": "Wall-mounted christmas garlands with berries, bows and little bells in 5 colours. Neighbouring pieces connect seamlessly.",
   "authors": [
     "Claude"
   ],
   "license": "CC0-1.0",
-  "icon": "assets/christmaslights/icon.png",
+  "icon": "assets/christmasgarland/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.christmaslights.ChristmasLights"
+      "com.christmasgarland.ChristmasGarland"
     ],
     "client": [
-      "com.christmaslights.client.ChristmasLightsClient"
+      "com.christmasgarland.client.ChristmasGarlandClient"
     ]
   },
   "depends": {
